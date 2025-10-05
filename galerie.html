@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie – Speedpark</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+      overflow-x:hidden;
+    }
+
+    /* Navigation */
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      font-weight:500;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      transition:0.3s;
+    }
+    nav a:hover {color:#e63946;}
+
+    /* Hero */
+    .hero {
+      height:40vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      text-align:center;
+      margin-top:70px;
+    }
+    .hero h1 {
+      font-family:'Dancing Script', cursive;
+      font-size:60px;
+      color:#fff;
+    }
+
+    /* Galerie Grid */
+    .galerie {
+      padding:80px 10%;
+    }
+    .galerie h2 {
+      text-align:center;
+      font-size:32px;
+      margin-bottom:40px;
+      font-weight:600;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+    .grid-item {
+      position:relative;
+      overflow:hidden;
+      border-radius:12px;
+    }
+    .grid-item img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform 0.4s, filter 0.4s;
+    }
+    .grid-item:hover img {
+      transform:scale(1.1);
+      filter:brightness(0.8);
+    }
+    .caption {
+      position:absolute;
+      bottom:0;
+      left:0;
+      right:0;
+      padding:10px;
+      text-align:center;
+      background:rgba(0,0,0,0.5);
+      color:#fff;
+      font-size:16px;
+      opacity:0;
+      transition:opacity 0.4s;
+    }
+    .grid-item:hover .caption {
+      opacity:1;
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+      font-family:Montserrat, sans-serif;
+    }
+    footer p {margin:5px 0;}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Galerie</h1>
+  </section>
+
+  <!-- Galerie Grid -->
+  <section class="galerie">
+    <h2>Unsere Projekte & Eindrücke</h2>
+    <div class="grid">
+      <div class="grid-item">
+        <img src="images/moped1.jpeg" alt="Moped 1">
+        <div class="caption">Umbau Simson S51</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped2.jpeg" alt="Moped 2">
+        <div class="caption">Carbon Seitendeckel</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped3.jpeg" alt="Moped 3">
+        <div class="caption">Restauration Baujahr 1982</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped4.jpeg" alt="Moped 4">
+        <div class="caption">Prüfstand Testlauf</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped5.jpeg" alt="Moped 5">
+        <div class="caption">Werkstatt Einblick</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped6.jpeg" alt="Moped 4">
+        <div class="caption">Prüfstand Testlauf</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped7.jpeg" alt="Moped 4">
+        <div class="caption">Prüfstand Testlauf</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped8.jpeg" alt="Moped 4">
+        <div class="caption">Prüfstand Testlauf</div>
+      </div>
+      <div class="grid-item">
+        <img src="images/moped9.jpeg" alt="Moped 4">
+        <div class="caption">Prüfstand Testlauf</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>

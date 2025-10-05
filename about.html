@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns – Speedpark</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+      overflow-x:hidden;
+      line-height:1.6;
+    }
+
+    /* Navigation */
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      font-weight:500;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      transition:0.3s;
+    }
+    nav a:hover {color:#e63946;}
+
+    /* Hero Section */
+    .hero {
+      height:40vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      text-align:center;
+      margin-top:70px;
+    }
+    .hero h1 {
+      font-family:'Dancing Script', cursive;
+      font-size:60px;
+      color:#fff;
+    }
+
+    /* Content Section */
+    .section {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:80px 10%;
+      gap:60px;
+    }
+    .section img {
+      width:45%;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    }
+    .section .text {
+      width:55%;
+    }
+    .section .text h2 {
+      font-size:28px;
+      margin-bottom:15px;
+      font-weight:600;
+    }
+    .section .text p {
+      color:#ccc;
+      font-size:18px;
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+      font-family:Montserrat, sans-serif;
+    }
+    footer p {margin:5px 0;}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Über uns</h1>
+  </section>
+
+  <!-- Content 1 -->
+  <section class="section">
+    <img src="images/werkstatt1.jpeg" alt="Unsere Werkstatt">
+    <div class="text">
+      <h2>Speedpark – Leidenschaft auf zwei Rädern</h2>
+      <p>
+        Wir bei Speedpark sind spezialisiert auf Restauration, Umbauten und Tuning 
+        von Simson-Mopeds und anderen Klassikern. Mit viel Liebe zum Detail verbinden 
+        wir traditionelles Handwerk mit modernen Techniken.
+      </p>
+    </div>
+  </section>
+
+  <!-- Content 2 -->
+  <section class="section" style="flex-direction:row-reverse;">
+    <img src="images/werkstatt2.jpeg" alt="Unsere Werkstatt">
+    <div class="text">
+      <h2>Familienbetrieb mit Geschichte</h2>
+      <p>
+        Gegründet von Moritz Klemmt, inspiriert durch die Werkstattleidenschaft seines Vaters, 
+        wächst Speedpark als Kombination aus Tradition und Innovation. 
+        Heute arbeiten wir gemeinsam daran, Mopeds auf das nächste Level zu bringen.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>

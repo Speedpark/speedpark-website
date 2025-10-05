@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prüfstand – Speedpark</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+      overflow-x:hidden;
+      line-height:1.6;
+    }
+
+    /* Navigation */
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      font-weight:500;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      transition:0.3s;
+    }
+    nav a:hover {color:#e63946;}
+
+    /* Hero */
+    .hero {
+      height:50vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      text-align:center;
+      margin-top:70px;
+    }
+    .hero h1 {
+      font-family:'Dancing Script', cursive;
+      font-size:60px;
+      color:#fff;
+      margin-bottom:20px;
+    }
+
+    /* Button */
+    .btn {
+      display:inline-block;
+      padding:14px 38px;
+      background:#e63946;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      font-weight:600;
+      border-radius:30px;
+      text-decoration:none;
+      transition:all 0.3s ease;
+    }
+    .btn:hover {
+      background:#fff;
+      color:#111;
+      transform:translateY(-3px);
+    }
+
+    /* Content */
+    .section {
+      padding:80px 10%;
+      display:flex;
+      flex-wrap:wrap;
+      gap:60px;
+      align-items:center;
+    }
+    .section img {
+      flex:1;
+      min-width:300px;
+      max-width:500px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    }
+    .section .text {
+      flex:1;
+      min-width:300px;
+    }
+    .section .text h2 {
+      font-size:28px;
+      margin-bottom:20px;
+      font-weight:600;
+    }
+    .section .text p {
+      font-size:18px;
+      color:#ccc;
+    }
+
+    /* Bilder Galerie */
+    .bilder {
+      padding:80px 10%;
+    }
+    .bilder h2 {
+      text-align:center;
+      font-size:32px;
+      margin-bottom:40px;
+      font-weight:600;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap:20px;
+    }
+    .grid img {
+      width:100%;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+      font-family:Montserrat, sans-serif;
+    }
+    footer p {margin:5px 0;}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Prüfstand</h1>
+    <a href="rangliste.html" class="btn">Zur Rangliste</a>
+  </section>
+
+  <!-- Content -->
+  <section class="section">
+    <div class="text">
+      <h2>Leistung präzise messen</h2>
+      <p>
+        Mit unserem modernen Prüfstand können wir die Leistung, das Drehmoment und das Verhalten
+        deiner Maschine exakt analysieren. So bekommst du schwarz auf weiß die Ergebnisse
+        von Umbauten, Tuningmaßnahmen oder Restaurationen.
+      </p>
+    </div>
+    <img src="images/pruefstand1.jpeg" alt="Prüfstand Bild 1">
+  </section>
+
+  <section class="section" style="flex-direction:row-reverse;">
+    <div class="text">
+      <h2>Vorteile für dich</h2>
+      <p>
+        • Genaue Leistungswerte statt Schätzungen <br>
+        • Optimierung von Vergaser, Auspuff und Zündung <br>
+        • Nachweis der Veränderungen bei Umbauten <br>
+        • Ideal für Garantie- oder Verkaufsunterlagen
+      </p>
+    </div>
+    <img src="images/pruefstand2.jpeg" alt="Prüfstand Bild 2">
+  </section>
+
+  <!-- Galerie -->
+  <section class="bilder">
+    <h2>Einblicke in den Prüfstand</h2>
+    <div class="grid">
+      <img src="images/pruefstand3.jpeg" alt="Prüfstand Bild 3">
+      <img src="images/pruefstand4.jpeg" alt="Prüfstand Bild 4">
+      <img src="images/pruefstand5.jpeg" alt="Prüfstand Bild 5">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speedpark Motorcycles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+      overflow-x:hidden;
+    }
+
+    /* Navigation */
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      font-weight:500;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      transition:0.3s;
+    }
+    nav a:hover {color:#e63946;}
+
+    /* Hero Bereich */
+    .clean-hero {
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+      background: linear-gradient(120deg, #0d0d0d, #1a1a1a, #0d0d0d);
+      background-size: 200% 200%;
+      animation: gradientShift 15s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% {background-position: left top;}
+      50% {background-position: right bottom;}
+      100% {background-position: left top;}
+    }
+
+    .hero-name {
+      font-family:'Dancing Script', cursive;
+      font-size:100px;
+      font-weight:700;
+      color:#fff;
+      margin-bottom:15px;
+      animation:fadeIn 2s ease-in-out;
+    }
+
+    .hero-subtitle {
+      font-family:'Montserrat', sans-serif;
+      font-size:20px;
+      font-weight:300;
+      color:#ccc;
+      margin-bottom:40px;
+      animation:fadeIn 2.5s ease-in-out;
+    }
+
+    .btn {
+      display:inline-block;
+      padding:14px 38px;
+      background:#e63946;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      font-weight:600;
+      border-radius:30px;
+      text-decoration:none;
+      transition:all 0.3s ease;
+      animation:fadeInUp 3s ease-in-out;
+    }
+    .btn:hover {
+      background:#fff;
+      color:#111;
+      transform:translateY(-3px);
+    }
+
+    /* Animationen */
+    @keyframes fadeIn {
+      from {opacity:0; transform:translateY(20px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity:0; transform:translateY(40px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+      font-family:Montserrat, sans-serif;
+    }
+    footer p {margin:5px 0;}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a> <!-- Neuer Reiter -->
+      <a href="login.html">Login</a> <!-- Login Reiter -->
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="clean-hero">
+    <div class="hero-content">
+      <h1 class="hero-name">Moritz Klemmt</h1>
+      <p class="hero-subtitle">Motorcycles • Custom • Restauration</p>
+      <a href="about.html" class="btn">Mehr erfahren</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>

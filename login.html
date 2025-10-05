@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login – Speedpark</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+    }
+
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      color:#fff;
+      font-weight:500;
+    }
+    nav a:hover {color:#e63946;}
+
+    .hero {
+      height:40vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      margin-top:70px;
+      background:linear-gradient(135deg,#0d0d0d,#1a1a1a);
+    }
+    .hero h1 {
+      font-family:'Dancing Script', cursive;
+      font-size:60px;
+      color:#fff;
+    }
+
+    .login-container {
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:60px 10%;
+    }
+    form {
+      background:#1a1a1a;
+      padding:40px;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4);
+      width:100%;
+      max-width:400px;
+    }
+    form h2 {
+      text-align:center;
+      margin-bottom:30px;
+      font-weight:600;
+    }
+    form input {
+      width:100%;
+      padding:12px;
+      margin-bottom:20px;
+      border:none;
+      border-radius:8px;
+      font-size:16px;
+    }
+    form input[type="submit"] {
+      background:#e63946;
+      color:#fff;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+    form input[type="submit"]:hover {
+      background:#fff;
+      color:#111;
+    }
+    .error {
+      color:#e63946;
+      text-align:center;
+      margin-bottom:15px;
+      display:none;
+    }
+
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Login</h1>
+  </section>
+
+  <div class="login-container">
+    <form id="loginForm">
+      <h2>Mitarbeiter-Login</h2>
+      <div class="error" id="errorMsg">❌ Falscher Benutzername oder Passwort</div>
+      <input type="text" id="username" placeholder="Benutzername" required>
+      <input type="password" id="password" placeholder="Passwort" required>
+      <input type="submit" value="Einloggen">
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+      const error = document.getElementById("errorMsg");
+
+      // Beispiel Zugangsdaten
+      if(user === "admin" && pass === "speedpark") {
+        window.location.href = "dashboard.html";
+      } else {
+        error.style.display = "block";
+      }
+    });
+  </script>
+</body>
+</html>

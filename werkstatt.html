@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Werkstatt – Speedpark</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family:'Montserrat', sans-serif;
+      color:#fff;
+      background:#0d0d0d;
+      overflow-x:hidden;
+      line-height:1.6;
+    }
+
+    /* Navigation */
+    header {
+      position:fixed;
+      top:0; left:0; right:0;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      background:rgba(0,0,0,0.4);
+      backdrop-filter: blur(10px);
+      z-index:1000;
+    }
+    header .logo-text {
+      font-family:'Dancing Script', cursive;
+      font-size:28px;
+      color:#fff;
+    }
+    nav a {
+      margin-left:25px;
+      text-decoration:none;
+      font-weight:500;
+      font-family:Montserrat, sans-serif;
+      color:#fff;
+      transition:0.3s;
+    }
+    nav a:hover {color:#e63946;}
+
+    /* Hero */
+    .hero {
+      height:40vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      text-align:center;
+      margin-top:70px;
+    }
+    .hero h1 {
+      font-family:'Dancing Script', cursive;
+      font-size:60px;
+      color:#fff;
+    }
+
+    /* Leistungen */
+    .leistungen {
+      padding:80px 10%;
+      text-align:center;
+    }
+    .leistungen h2 {
+      font-size:32px;
+      margin-bottom:40px;
+      font-weight:600;
+    }
+    .cards {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:30px;
+    }
+    .card {
+      background:#1a1a1a;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 6px 15px rgba(0,0,0,0.4);
+      transition:transform 0.3s;
+    }
+    .card:hover {
+      transform:translateY(-5px);
+    }
+    .card img {
+      height:60px;
+      margin-bottom:20px;
+    }
+    .card h3 {
+      margin-bottom:15px;
+      font-size:22px;
+    }
+    .card p {
+      color:#ccc;
+      font-size:16px;
+    }
+
+    /* Werkstatt Bilder */
+    .werkstatt-bilder {
+      padding:80px 10%;
+    }
+    .werkstatt-bilder h2 {
+      font-size:32px;
+      margin-bottom:40px;
+      text-align:center;
+    }
+    .bilder-grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap:20px;
+    }
+    .bilder-grid img {
+      width:100%;
+      border-radius:15px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    }
+
+    /* Footer */
+    footer {
+      background:#000;
+      color:#fff;
+      padding:40px 10%;
+      text-align:center;
+      font-family:Montserrat, sans-serif;
+    }
+    footer p {margin:5px 0;}
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="logo-text">Speedpark</div>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="about.html">Über uns</a>
+      <a href="werkstatt.html">Werkstatt</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="pruefstand.html">Prüfstand</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Werkstatt</h1>
+  </section>
+
+  <!-- Leistungen -->
+  <section class="leistungen">
+    <h2>Unsere Leistungen</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/icon_restauration.png" alt="Restauration Icon">
+        <h3>Restauration</h3>
+        <p>Von der Komplettrestauration bis zur Detailarbeit – wir bringen Mopeds zurück ins Leben.</p>
+      </div>
+      <div class="card">
+        <img src="images/icon_tuning.png" alt="Tuning Icon">
+        <h3>Tuning</h3>
+        <p>Mehr Leistung, mehr Style – mit Erfahrung und Fachwissen holen wir das Maximum raus.</p>
+      </div>
+      <div class="card">
+        <img src="images/icon_wartung.png" alt="Wartung Icon">
+        <h3>Wartung</h3>
+        <p>Regelmäßige Pflege und Inspektionen für lange Fahrfreude und Zuverlässigkeit.</p>
+      </div>
+      <div class="card">
+        <img src="images/icon_custom.png" alt="Custom Icon">
+        <h3>Custom Builds</h3>
+        <p>Individuelle Umbauten nach deinen Wünschen – echte Unikate, die auf der Straße auffallen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Werkstatt Bilder -->
+  <section class="werkstatt-bilder">
+    <h2>Einblicke in unsere Werkstatt</h2>
+    <div class="bilder-grid">
+      <img src="images/werkstatt4.jpeg" alt="Werkstatt Bild 1">
+      <img src="images/werkstatt5.jpeg" alt="Werkstatt Bild 2">
+      <img src="images/werkstatt3.jpeg" alt="Werkstatt Bild 3">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Speedpark Motorcycles – Alle Rechte vorbehalten</p>
+  </footer>
+</body>
+</html>
